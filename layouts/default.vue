@@ -51,6 +51,7 @@ export default {
 				{ label: 'domain lookup', to: '/lookup' },
 				{ label: 'contrast', to: '/contrast' },
 				{ label: 'encrypt/decrypt', to: '/encrypt' },
+				{ label: 'rbx decal id', to: '/decal-id' },
 				{ label: 'uuid/objectid', to: '/uuid' },
 				{ label: 'mcuuid', to: '/mcuuid' },
 				{ label: 'mouse tests', to: '/mouse' },
